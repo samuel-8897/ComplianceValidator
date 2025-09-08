@@ -1,0 +1,2 @@
+ALTER TABLE core_users
+ADD COLUMN email_provider VARCHAR(50) GENERATED ALWAYS AS (SUBSTRING_INDEX(email, '@', -1)) VIRTUAL;
